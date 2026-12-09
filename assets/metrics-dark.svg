@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 120" width="840" height="120" role="img" aria-label="GitHub Activity Placeholder">
+  <rect x="1" y="1" width="838" height="118" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
+  <rect x="28" y="32" width="4" height="56" rx="2" fill="#818cf8" />
+  <text x="46" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#f0f6fc">
+    GitHub Activity &amp; Language Overview
+  </text>
+  <text x="46" y="79" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e">
+    Self-hosted via GitHub Actions (lowlighter/metrics) — run "Update Profile Metrics" workflow to populate live stats.
+  </text>
+</svg>
