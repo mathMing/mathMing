@@ -5,11 +5,7 @@
 <br />
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-    <img alt="mathMing — Trustworthy, Multimodal & Edge-Deployable AI Systems" src="./assets/header-light.svg" width="100%" />
-  </picture>
+  <img src="./assets/neural-pulse-lattice.svg" alt="Mingda Duan (@mathMing) — Neural Pulse Lattice" width="100%" />
 </div>
 
 <br />
@@ -31,21 +27,54 @@
 
 ---
 
-## About Me
+## Transmission / About Me
 
-Hi, I am **mathMing (Tyanyuan)** — a researcher and systems engineer working at the intersection of **trustworthy machine learning, multimodal foundation models, medical imaging, and edge AI deployment**.  
-My work focuses on bridging rigorous algorithmic research with reproducible, resource-aware engineering systems that run reliably from clinical/server workloads to constrained embedded hardware.
+Hi, I am **Mingda Duan (`@mathMing`)** — a researcher and systems engineer working at the intersection of **trustworthy machine learning, multimodal foundation models, medical imaging, AI security, and edge AI deployment**.  
+My work bridges rigorous algorithmic research with reproducible, resource-aware engineering systems — from clinical pipelines and GPU solvers to cross-platform developer tools and embedded hardware.
 
 ---
 
-## Research Interests
+## Research & Engineering Pillars
 
 | Pillar | Focus Areas | Core Methods & Tooling |
 | :--- | :--- | :--- |
-| **Medical Image Analysis & AI for Healthcare** | Volumetric segmentation, computer-aided diagnosis, clinical AI workflows, quantitative 3D visualization | `MONAI`, `SimpleITK`, `NiBabel`, `3D Slicer` |
-| **Multimodal Learning, VLM & LLM** | Vision-language alignment, cross-modal reasoning, domain-adaptive fine-tuning, efficient inference serving | `PyTorch`, `Transformers`, `vLLM`, `LangChain` |
-| **AI Security & Cybersecurity** | Adversarial robustness, trustworthy model evaluation, system & network security analysis | `PyTorch Adversarial Tools`, `Wireshark`, `Kali`, `Burp Suite` |
-| **Edge AI & Embedded Vision Deployment** | Model compression, INT8 / mixed-precision quantization, NPU/KPU compilation, real-time edge-cloud & 3D digital twins | `CanMV / K230 (nncase)`, `TensorRT`, `ONNX Runtime`, `Three.js` |
+| **Medical Imaging & AI for Healthcare** | Volumetric segmentation, retinal foundation models, clinical screening workflows, 3D visualization | `MONAI`, `RETFound`, `SimpleITK`, `NiBabel`, `3D Slicer` |
+| **Multimodal Learning, VLM & LLM** | Vision-language alignment, missing-modality robustness, hybrid RAG, efficient inference | `PyTorch`, `Transformers`, `vLLM`, `BGE`, `Qwen` |
+| **AI Security & Network Diagnostics** | Adversarial robustness, trustworthy evaluation, leak/purity diagnostics, system security | `PyTorch`, `WebRTC / DoH`, `Wireshark`, `Kali`, `Burp Suite` |
+| **Edge AI, Embedded & GPU Systems** | INT8 quantization, KPU/NPU compilation, sparse GPU solvers, real-time 3D digital twins | `CanMV / K230 (nncase)`, `CUDA / MXMACA`, `ONNX WASM`, `Three.js` |
+
+---
+
+## Featured Projects
+
+### Core Research, Medical AI & Edge Systems
+
+| Project | Domain | Key Highlights | Links |
+| :--- | :--- | :--- | :--- |
+| **[k230d-part-inspector](https://github.com/mathMing/k230d-part-inspector)** | Edge AI · 3D Digital Twin | Industrial visual inspection on **ATK-DNK230D (CanMV K230)** v6.0 — combines explainable geometry vision with 4 hot-swappable KPU INT8 models (`TriTask` 776 KB, `Uni16` 16-domain calibrated **96.05%**, `PatchCore v4`), plus browser **ONNX WASM** inference (**100.0% @ 51–62 ms**) and a **Three.js** 3D workbench. | [Repo](https://github.com/mathMing/k230d-part-inspector) · [Docs](https://github.com/mathMing/k230d-part-inspector/tree/main/docs) |
+| **[AI4C](https://github.com/mathMing/AI4C)** | Medical AI · RETFound | **TongGuan ChengKang** (Smart City Graduate Competition · Healthcare Track) — eye-to-systemic chronic disease early screening built on **RETFound**, featuring DR 5-grade classification, Grad-CAM maps, SQLite follow-up, and a Plotly 3D urban health cockpit (`PyTorch` · `FastAPI` · `Streamlit`). | [Repo](https://github.com/mathMing/AI4C) · [v1.0.0](https://github.com/mathMing/AI4C/tags) |
+| **[MedFlow](https://github.com/mathMing/MedFlow)** | Medical Imaging · MLOps | Unattended 2D/3D medical imaging experiment platform (`.nii.gz` CT/MRI, endoscopy, pathology, X-ray) with **PyTorch / MONAI** factory hooks, auto lesion-slice tri-color overlays, and **Feishu WebSocket** mobile remote control (`/gpu`, `/run`, `/stop`). | [Repo](https://github.com/mathMing/MedFlow) |
+| **[EDA-MUXI](https://github.com/mathMing/EDA-MUXI)** | GPU Computing · EDA | 2026 China Graduate IC Contest · EDA Elite Challenge Track 7 — sparse matrix LU solver and 4-GPU 16-worker **SPICE acceleration** on MetaX GPUs (`CUDA / MXMACA`, V14 server benchmark **87.94 / 100**, `Apache-2.0`). | [Repo](https://github.com/mathMing/EDA-MUXI) |
+
+### Open-Source Tools & Cross-Platform Apps
+
+| Project | Domain | Key Highlights | Links |
+| :--- | :--- | :--- | :--- |
+| **[agent-quota-monitor](https://github.com/mathMing/agent-quota-monitor)** | AI DevTools · Desktop/CLI | Local-first, privacy-safe quota monitor for **macOS, Windows & Linux** (`MIT`) — tracks **19+ AI coding agents & API wallets** (Codex, Gemini CLI, DeepSeek, DSH, Hermes, Claude Code, etc.) with multi-account grouping, smart switching recommendations, system tray, and encrypted local SQLite storage. | [Repo](https://github.com/mathMing/agent-quota-monitor) · [v1.0.0](https://github.com/mathMing/agent-quota-monitor/tags) |
+| **[colab-monitor](https://github.com/mathMing/colab-monitor)** | Compute Ops · Desktop/CLI | Cross-platform **Google Colab GPU/TPU** (`H100`, `A100`, `G4`, `L4`, `T4`, `V6E1`, `V5E1`) availability probe & grabber — pure-Python Colab REST + OAuth2 client, OS keyring storage, 24h hit-rate heatmap, and orphan-session cost guards. | [Repo](https://github.com/mathMing/colab-monitor) · [v1.0.0](https://github.com/mathMing/colab-monitor/tags) |
+| **[PitchCraft](https://github.com/mathMing/PitchCraft)** | iOS · Acoustic AI & BLE | Native **Swift 6 / iOS 18+** acoustic physics puzzle (`MIT`) — sub-4-cent **vDSP YIN** pitch tracking, zero-allocation `AVAudioSourceNode` synth, real-time 3-voice counterpoint AI, and dual-protocol **ESP32-S3 BLE** ocarina companion. | [Repo](https://github.com/mathMing/PitchCraft) |
+
+### Live Web Demos & Additional Research
+
+| Project | Domain | Key Highlights | Links |
+| :--- | :--- | :--- | :--- |
+| **[raster-lab](https://github.com/mathMing/raster-lab)** | CV Lab · Local RAG | Interactive image-processing study lab (`MIT`) — zero-upload **OpenCV.js** side-by-side parameter experiments in the browser, plus local **BGE + Qwen** hybrid RAG with citation verification and round-based study planning. | [Live Demo](https://mathming.github.io/raster-lab/) · [Repo](https://github.com/mathMing/raster-lab) |
+| **[net-pulse](https://github.com/mathMing/net-pulse)** | Network Diagnostics | Zero-backend static browser diagnostic suite — explainable 0–100 multi-source IP purity scoring, live RTT / Jitter / packet-loss stress charts, **WebRTC & triple-DoH DNS leak checks**, AI/streaming reachability, and Cloudflare edge speed testing. | [Live Demo](https://mathming.github.io/net-pulse/) · [Repo](https://github.com/mathMing/net-pulse) |
+
+> **More Public Research & Prototypes:**
+> **[MissShift](https://github.com/mathMing/MissShift)** *(imputation gain prediction under missingness-mechanism shift)* ·
+> **[HKS930](https://github.com/mathMing/HKS930)** *(Octos-based ARC-Bench agent adapter)* ·
+> **[Protenix-RNA](https://github.com/mathMing/Protenix-RNA)** *(protein & RNA structure prediction)*
 
 ---
 
@@ -53,71 +82,53 @@ My work focuses on bridging rigorous algorithmic research with reproducible, res
 
 | Layer | Technologies & Platforms |
 | :--- | :--- |
-| **Languages** | ![Python](https://img.shields.io/badge/Python-334155?style=flat-square&logo=python&logoColor=white) ![C/C++](https://img.shields.io/badge/C%2FC%2B%2B-334155?style=flat-square&logo=cplusplus&logoColor=white) ![Shell](https://img.shields.io/badge/Shell-334155?style=flat-square&logo=gnubash&logoColor=white) ![LaTeX](https://img.shields.io/badge/LaTeX-334155?style=flat-square&logo=latex&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-334155?style=flat-square&logo=javascript&logoColor=white) ![HTML/CSS](https://img.shields.io/badge/HTML%2FCSS-334155?style=flat-square&logo=html5&logoColor=white) |
-| **Deep Learning & Multimodal** | ![PyTorch](https://img.shields.io/badge/PyTorch-4f46e5?style=flat-square&logo=pytorch&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Transformers-4f46e5?style=flat-square&logo=huggingface&logoColor=white) ![ONNX](https://img.shields.io/badge/ONNX-4f46e5?style=flat-square&logo=onnx&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-4f46e5?style=flat-square&logo=opencv&logoColor=white) ![vLLM](https://img.shields.io/badge/vLLM-4f46e5?style=flat-square) ![LangChain](https://img.shields.io/badge/LangChain-4f46e5?style=flat-square&logo=langchain&logoColor=white) |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-334155?style=flat-square&logo=python&logoColor=white) ![C/C++](https://img.shields.io/badge/C%2FC%2B%2B-334155?style=flat-square&logo=cplusplus&logoColor=white) ![Swift](https://img.shields.io/badge/Swift_6-334155?style=flat-square&logo=swift&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-334155?style=flat-square&logo=javascript&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-334155?style=flat-square&logo=typescript&logoColor=white) ![Shell](https://img.shields.io/badge/Shell-334155?style=flat-square&logo=gnubash&logoColor=white) ![LaTeX](https://img.shields.io/badge/LaTeX-334155?style=flat-square&logo=latex&logoColor=white) |
+| **Deep Learning & Multimodal** | ![PyTorch](https://img.shields.io/badge/PyTorch-4f46e5?style=flat-square&logo=pytorch&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Transformers-4f46e5?style=flat-square&logo=huggingface&logoColor=white) ![ONNX](https://img.shields.io/badge/ONNX_%2F_WASM-4f46e5?style=flat-square&logo=onnx&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-4f46e5?style=flat-square&logo=opencv&logoColor=white) ![vLLM](https://img.shields.io/badge/vLLM-4f46e5?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-4f46e5?style=flat-square&logo=fastapi&logoColor=white) |
 | **Medical Imaging & SciComp** | ![MONAI](https://img.shields.io/badge/MONAI-0284c7?style=flat-square) ![SimpleITK](https://img.shields.io/badge/SimpleITK_%2F_NiBabel-0284c7?style=flat-square) ![3D Slicer](https://img.shields.io/badge/3D_Slicer-0284c7?style=flat-square) ![NumPy](https://img.shields.io/badge/NumPy_%2F_SciPy-0284c7?style=flat-square&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-0284c7?style=flat-square&logo=scikitlearn&logoColor=white) |
-| **Edge AI & Embedded** | ![CanMV K230](https://img.shields.io/badge/CanMV_K230_(nncase)-0f766e?style=flat-square) ![TensorRT](https://img.shields.io/badge/TensorRT-0f766e?style=flat-square&logo=nvidia&logoColor=white) ![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-0f766e?style=flat-square) ![INT8 Quantization](https://img.shields.io/badge/INT8_Quantization-0f766e?style=flat-square) ![Linux](https://img.shields.io/badge/Linux_%2F_WSL2-0f766e?style=flat-square&logo=linux&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-0f766e?style=flat-square&logo=docker&logoColor=white) |
+| **Edge AI, GPU & Embedded** | ![CanMV K230](https://img.shields.io/badge/CanMV_K230_(nncase)-0f766e?style=flat-square) ![ESP32-S3](https://img.shields.io/badge/ESP32--S3_BLE-0f766e?style=flat-square) ![CUDA](https://img.shields.io/badge/CUDA_%2F_MXMACA-0f766e?style=flat-square&logo=nvidia&logoColor=white) ![TensorRT](https://img.shields.io/badge/TensorRT-0f766e?style=flat-square) ![Linux](https://img.shields.io/badge/Linux_%2F_WSL2-0f766e?style=flat-square&logo=linux&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-0f766e?style=flat-square&logo=docker&logoColor=white) |
 | **AI & Cyber Security** | ![Adversarial Robustness](https://img.shields.io/badge/Adversarial_Robustness-475569?style=flat-square) ![Kali Linux](https://img.shields.io/badge/Kali_Linux-475569?style=flat-square&logo=kalilinux&logoColor=white) ![Wireshark](https://img.shields.io/badge/Wireshark-475569?style=flat-square&logo=wireshark&logoColor=white) ![Burp Suite](https://img.shields.io/badge/Burp_Suite-475569?style=flat-square) |
-| **Frontend & 3D Viz** | ![Three.js](https://img.shields.io/badge/Three.js_%2F_WebGL-1e293b?style=flat-square&logo=threedotjs&logoColor=white) ![ECharts](https://img.shields.io/badge/ECharts-1e293b?style=flat-square&logo=apacheecharts&logoColor=white) ![Vue](https://img.shields.io/badge/Vue-1e293b?style=flat-square&logo=vuedotjs&logoColor=white) ![React](https://img.shields.io/badge/React-1e293b?style=flat-square&logo=react&logoColor=white) |
+| **Frontend, Desktop & 3D Viz** | ![Three.js](https://img.shields.io/badge/Three.js_%2F_WebGL-1e293b?style=flat-square&logo=threedotjs&logoColor=white) ![Vue](https://img.shields.io/badge/Vue_3-1e293b?style=flat-square&logo=vuedotjs&logoColor=white) ![React](https://img.shields.io/badge/React-1e293b?style=flat-square&logo=react&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-1e293b?style=flat-square&logo=streamlit&logoColor=white) ![SwiftUI](https://img.shields.io/badge/SwiftUI_%2F_SpriteKit-1e293b?style=flat-square) |
 
 ---
 
-## Featured Projects
-
-> *Curating selected open-source repositories, edge-deployment toolkits, and reproducible research artifacts — updates coming soon.*
-
-<!--
-TEMPLATE — Uncomment and customize when ready to publish project cards:
-
-| Project | Domain | Key Highlights | Links |
-| :--- | :--- | :--- | :--- |
-| **[project-name](https://github.com/mathMing/project-name)** | Edge AI / 3D Vision | Brief 1-line summary with verified metrics (e.g., model size, latency, accuracy). | [Repo](https://github.com/mathMing/project-name) |
-| **[project-name-2](https://github.com/mathMing/project-name-2)** | Multimodal / Medical | Brief 1-line summary highlighting reproducible pipeline and dataset scope. | [Repo](https://github.com/mathMing/project-name-2) |
--->
-
----
-
-## Publications, Patents & News
-
-> *Publications, preprints, software copyrights, and research milestones will be listed here as they become publicly available.*
-
-<!--
-TEMPLATE — Uncomment when ready to add news, papers, or intellectual property:
-
-### News
-- **[YYYY.MM]** Milestone description (e.g., paper accepted / preprint released / open-source toolkit v1.0).
-
-### Selected Publications & Preprints
-- **Paper Title Here.** Authors (**mathMing** et al.). *Venue / arXiv YYYY*. [[Paper](https://arxiv.org/abs/xxxx.xxxxx)] [[Code](https://github.com/mathMing/repo)]
-
-### Patents & Software Copyrights
-- **Software Copyright / Patent Title** (`Reg. No. / App. No.`) — Brief scope description.
--->
-
----
-
-## Background & Honors
-
-- **Focus**: Graduate-level research and full-stack AI systems engineering spanning medical imaging, multimodal foundation models, trustworthy/secure AI, and embedded edge deployment.
-- **Honors & Competitions**: *Updating — competition awards and academic honors will be added here soon.*
-
-<!--
-TEMPLATE — Uncomment when ready to add honors & competition awards:
-
-- **[YYYY]** Competition / Honor Name — **Award Tier** (Brief role or project note)
--->
-
----
-
-## GitHub Activity
+## GitHub Activity & Contribution Snake
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/metrics-light.svg" />
-    <img alt="mathMing GitHub Metrics" src="./assets/metrics-light.svg" width="840" />
+    <img alt="Mingda Duan (@mathMing) GitHub Metrics" src="./assets/metrics-light.svg" width="840" />
   </picture>
 </div>
+
+<br />
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mathMing/mathMing/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mathMing/mathMing/output/snake.svg" />
+    <img alt="Mingda Duan (@mathMing) Contribution Snake" src="https://raw.githubusercontent.com/mathMing/mathMing/output/snake.svg" width="100%" />
+  </picture>
+</div>
+
+---
+
+## Publications, Patents & Honors
+
+> *Publications, preprints, software copyrights, and competition awards will be listed here as they become publicly available.*
+
+<!--
+TEMPLATE — Uncomment when ready to publish:
+
+### News
+- **[YYYY.MM]** Milestone description (e.g., paper accepted / preprint released / competition award).
+
+### Selected Publications & Preprints
+- **Paper Title Here.** Authors (**Mingda Duan** et al.). *Venue / arXiv YYYY*. [[Paper](https://arxiv.org/abs/xxxx.xxxxx)] [[Code](https://github.com/mathMing/repo)]
+
+### Patents & Honors
+- **[YYYY]** Competition / Patent / Software Copyright Name — **Tier / Reg. No.**
+-->
 
 ---
 
@@ -132,8 +143,7 @@ I welcome academic collaborations, paper reproduction exchanges, open-source eng
 | **GitHub** | [@mathMing](https://github.com/mathMing) · [Open an Issue / Discussion](https://github.com/mathMing/mathMing/issues) |
 | **WeChat** | `Mingda Duan` *(Scan QR code below)* |
 | **Xiaohongshu (rednote)** | `无敌大汤圆` · rednote ID: `42153621149` *(Scan QR code below)* |
-| **Academic Profiles** | Google Scholar · ORCID · Hugging Face *(Links updating — see comment block below)* |
-| **International Social** | X (Twitter) · LinkedIn *(Links updating — see comment block below)* |
+| **Academic & Social Profiles** | Google Scholar · ORCID · Hugging Face · X · LinkedIn *(Links updating — see comment block below)* |
 
 <div align="center">
   <table>
@@ -151,18 +161,11 @@ I welcome academic collaborations, paper reproduction exchanges, open-source eng
 </div>
 
 <!--
-TODO — Replace the URLs below and move them into the table or badge row above when ready:
+TODO — Replace the URLs below when ready:
 
 - Google Scholar: https://scholar.google.com/citations?user=YOUR_SCHOLAR_ID
 - ORCID:          https://orcid.org/YOUR-ORCID-ID
 - Hugging Face:   https://huggingface.co/YOUR_HF_HANDLE
 - X (Twitter):    https://x.com/YOUR_X_HANDLE
 - LinkedIn:       https://www.linkedin.com/in/YOUR_LINKEDIN_ID
-
-Ready-to-paste badge row snippet:
-[![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-4f46e5?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=YOUR_SCHOLAR_ID)
-[![ORCID](https://img.shields.io/badge/ORCID-Profile-0f766e?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/YOUR-ORCID-ID)
-[![Hugging Face](https://img.shields.io/badge/Hugging_Face-Models-0284c7?style=flat-square&logo=huggingface&logoColor=white)](https://huggingface.co/YOUR_HF_HANDLE)
-[![X](https://img.shields.io/badge/X-%40HANDLE-334155?style=flat-square&logo=x&logoColor=white)](https://x.com/YOUR_X_HANDLE)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-1e293b?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR_LINKEDIN_ID)
 -->
