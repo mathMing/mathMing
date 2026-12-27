@@ -1,0 +1,54 @@
+name: Update Profile Metrics
+
+on:
+  schedule:
+    # Run weekly on Sunday at 02:00 UTC (10:00 Asia/Shanghai)
+    - cron: "0 2 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate Light Profile Metrics
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN || github.token }}
+          user: mathMing
+          template: classic
+          base: header, activity, community, repositories, metadata
+          filename: assets/metrics-light.svg
+          config_output: svg
+          config_timezone: Asia/Shanghai
+          config_animations: no
+          plugin_languages: yes
+          plugin_languages_limit: 8
+          plugin_languages_sections: most-used
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: half-year
+          committer_message: "chore(metrics): update light profile metrics [skip ci]"
+
+      - name: Generate Dark Profile Metrics
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN || github.token }}
+          user: mathMing
+          template: classic
+          base: header, activity, community, repositories, metadata
+          filename: assets/metrics-dark.svg
+          config_output: svg
+          config_timezone: Asia/Shanghai
+          config_animations: no
+          plugin_languages: yes
+          plugin_languages_limit: 8
+          plugin_languages_sections: most-used
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: half-year
+          extras_css: |
+            svg { background: #0d1117; color: #c9d1d9; }
+            .field, .label, .value, h2, h3 { color: #c9d1d9 !important; }
+            svg .chart-bars .entry .value { color: #8b949e !important; }
+          committer_message: "chore(metrics): update dark profile metrics [skip ci]"
