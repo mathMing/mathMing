@@ -1,0 +1,249 @@
+{
+  "version": 1,
+  "login": "mathMing",
+  "seed": "#4F6EF7",
+  "seedFromAvatar": false,
+  "scheme": "expressive",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Mingda Duan",
+    "subtitle": "Medical imaging, VLM/LLM, AI security\n& edge-deployable AI systems.",
+    "typing": true,
+    "avatarShape": "cookie12",
+    "chips": [
+      {
+        "icon": "brand:python",
+        "label": "Python"
+      },
+      {
+        "icon": "brand:cplusplus",
+        "label": "C++"
+      },
+      {
+        "icon": "brand:swift",
+        "label": "Swift 6"
+      }
+    ]
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:github",
+        "url": "https://github.com/mathMing"
+      },
+      {
+        "icon": "public",
+        "url": "https://mathming.github.io/raster-lab/"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true,
+    "shape": "soft"
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "school",
+        "label": "Medical imaging (MONAI, RETFound) & clinical AI pipelines"
+      },
+      {
+        "icon": "rocket_launch",
+        "label": "Multimodal VLM/LLM, missing-modality robustness & RAG"
+      },
+      {
+        "icon": "deployed_code",
+        "label": "Edge AI (CanMV K230 INT8, ONNX WASM) & GPU solvers"
+      },
+      {
+        "icon": "visibility",
+        "label": "AI security, adversarial robustness & network diagnostics"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech & hardware stack",
+    "groups": [
+      {
+        "title": "Languages",
+        "items": [
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:cplusplus",
+            "label": "C / C++"
+          },
+          {
+            "icon": "brand:swift",
+            "label": "Swift 6"
+          },
+          {
+            "icon": "brand:typescript",
+            "label": "TypeScript"
+          },
+          {
+            "icon": "brand:javascript",
+            "label": "JavaScript"
+          }
+        ]
+      },
+      {
+        "title": "AI & Web",
+        "items": [
+          {
+            "icon": "lightbulb",
+            "label": "PyTorch / MONAI"
+          },
+          {
+            "icon": "brand:react",
+            "label": "React"
+          },
+          {
+            "icon": "brand:vuedotjs",
+            "label": "Vue 3"
+          },
+          {
+            "icon": "brand:vite",
+            "label": "Vite"
+          },
+          {
+            "icon": "brand:html5",
+            "label": "ONNX / Three.js"
+          }
+        ]
+      },
+      {
+        "title": "Edge & Tools",
+        "items": [
+          {
+            "icon": "terminal",
+            "label": "CanMV K230"
+          },
+          {
+            "icon": "brand:docker",
+            "label": "Docker"
+          },
+          {
+            "icon": "brand:linux",
+            "label": "Linux / WSL2"
+          },
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          },
+          {
+            "icon": "brand:githubactions",
+            "label": "GitHub Actions"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "k230d-part-inspector",
+      "AI4C",
+      "agent-quota-monitor",
+      "colab-monitor",
+      "PitchCraft",
+      "raster-lab"
+    ],
+    "overrides": {
+      "k230d-part-inspector": {
+        "icon": "deployed_code",
+        "shape": "soft",
+        "text": "DNK230D edge inspection: INT8 KPU (96.05%), ONNX WASM & Three.js 3D."
+      },
+      "AI4C": {
+        "icon": "visibility",
+        "shape": "soft",
+        "text": "RETFound retinal screening & 3D urban health cockpit (v1.0.0)."
+      },
+      "agent-quota-monitor": {
+        "icon": "monitoring",
+        "shape": "soft",
+        "text": "Local-first desktop & CLI quota monitor for 19+ AI agents (v1.0.0)."
+      },
+      "colab-monitor": {
+        "icon": "cloud",
+        "shape": "soft",
+        "text": "Cross-platform Colab GPU/TPU availability probe & grabber (v1.0.0)."
+      },
+      "PitchCraft": {
+        "icon": "music_note",
+        "shape": "soft",
+        "text": "Swift 6 iOS acoustic puzzle: YIN pitch, AI harmony & ESP32-S3 BLE."
+      },
+      "raster-lab": {
+        "icon": "palette",
+        "shape": "soft",
+        "text": "OpenCV.js image-processing lab with BGE + Qwen citation RAG."
+      }
+    },
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "palette",
+        "label": "Raster Lab",
+        "url": "https://mathming.github.io/raster-lab/",
+        "style": "filled"
+      },
+      {
+        "icon": "public",
+        "label": "NetPulse",
+        "url": "https://mathming.github.io/net-pulse/",
+        "style": "tonal"
+      },
+      {
+        "icon": "mail",
+        "label": "Academic Email",
+        "url": "mailto:m320326102@sues.edu.cn",
+        "style": "tonal"
+      },
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "https://github.com/mathMing?tab=repositories",
+        "style": "tonal"
+      }
+    ]
+  }
+}
