@@ -1,0 +1,674 @@
+{
+ "key": "488a933a",
+ "stars": 2,
+ "contributions": 59,
+ "repos": 40,
+ "followers": 8,
+ "languages": [
+  [
+   "Python",
+   2162416
+  ],
+  [
+   "TypeScript",
+   433226
+  ],
+  [
+   "JavaScript",
+   368865
+  ],
+  [
+   "Swift",
+   258431
+  ],
+  [
+   "TeX",
+   251913
+  ],
+  [
+   "Vue",
+   211654
+  ],
+  [
+   "HTML",
+   153830
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 8,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 26,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 27,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 0,
+  "longest": 3
+ },
+ "pins": [
+  {
+   "name": "agent-quota-monitor",
+   "url": "https://github.com/mathMing/agent-quota-monitor",
+   "text": "Local-first multi-agent & multi-account AI quota monitor desktop app (Codex, Gemini CLI, DeepSeek, DSH, Hermes, Claude Code, and 19+ providers)",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "ai-agents",
+    "claude-code",
+    "cli",
+    "codex",
+    "cross-platform",
+    "desktop-app",
+    "python",
+    "quota-monitor"
+   ]
+  },
+  {
+   "name": "AI4C",
+   "url": "https://github.com/mathMing/AI4C",
+   "text": "基于视网膜基础模型(RETFound)的眼底—全身慢病早筛与城市健康管理平台",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "ai-for-healthcare",
+    "digital-twin",
+    "fastapi",
+    "medical-imaging",
+    "ophthalmology",
+    "pytorch",
+    "retfound",
+    "streamlit"
+   ]
+  },
+  {
+   "name": "colab-monitor",
+   "url": "https://github.com/mathMing/colab-monitor",
+   "text": "Cross-platform desktop & web monitor for Google Colab GPU/TPU availability (macOS, Windows, Linux)",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": [
+    "cross-platform",
+    "desktop-app",
+    "google-colab",
+    "gpu-monitor",
+    "oauth2",
+    "python",
+    "tpu"
+   ]
+  },
+  {
+   "name": "GOSIM",
+   "url": "https://github.com/mathMing/GOSIM",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "gpustack",
+   "url": "https://github.com/mathMing/gpustack",
+   "text": "Simple, scalable AI model deployment on GPU clusters",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Protenix-RNA",
+   "url": "https://github.com/mathMing/Protenix-RNA",
+   "text": "蛋白质与RNA结构预测",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": [
+    "ai-for-science",
+    "protein-structure",
+    "rna",
+    "structural-biology"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "name": "colab-monitor",
+   "url": "https://github.com/mathMing/colab-monitor",
+   "text": "Cross-platform desktop & web monitor for Google Colab GPU/TPU availability (macOS, Windows, Linux)",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": [
+    "cross-platform",
+    "desktop-app",
+    "google-colab",
+    "gpu-monitor",
+    "oauth2",
+    "python",
+    "tpu"
+   ]
+  },
+  {
+   "name": "mathMing-Eye-diseasve-intelligent-recognition-system",
+   "url": "https://github.com/mathMing/mathMing-Eye-diseasve-intelligent-recognition-system",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "plato",
+   "url": "https://github.com/mathMing/plato",
+   "text": "智慧云图书馆： 能支撑智慧图书馆服务体系的图书馆管理与服务平台。",
+   "fork": true,
+   "stars": 1,
+   "language": "PHP",
+   "topics": []
+  },
+  {
+   "name": "net-pulse",
+   "url": "https://github.com/mathMing/net-pulse",
+   "text": "Pure static web diagnostics for IP purity, network stability, WebRTC & DNS leak checks, service reachability, and edge speed testing.",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": [
+    "dns-leak",
+    "doh",
+    "github-pages",
+    "ip-purity",
+    "network-diagnostics",
+    "speed-test",
+    "static-site",
+    "webrtc-leak"
+   ]
+  },
+  {
+   "name": "orca",
+   "url": "https://github.com/mathMing/orca",
+   "text": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "raster-lab",
+   "url": "https://github.com/mathMing/raster-lab",
+   "text": "光栅实验室 · 通过图像对照实验、带出处的问答和分轮练习理解图像处理原理。OpenCV + BGE + Qwen.",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "bge",
+    "education",
+    "github-pages",
+    "image-processing",
+    "opencv",
+    "opencv-js",
+    "qwen",
+    "rag"
+   ]
+  },
+  {
+   "name": "mathMing",
+   "url": "https://github.com/mathMing/mathMing",
+   "text": "GitHub Profile — Research & Engineering (Medical Imaging, Multimodal VLM/LLM, AI Security & Edge AI)",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "PitchCraft",
+   "url": "https://github.com/mathMing/PitchCraft",
+   "text": "Acoustic physics puzzle, real-time YIN pitch tracking, AI counterpoint, and ESP32-S3 BLE ocarina companion for iOS (Swift 6 / SpriteKit / SwiftUI)",
+   "fork": false,
+   "stars": 0,
+   "language": "Swift",
+   "topics": [
+    "ble-midi",
+    "esp32-s3",
+    "ios",
+    "pitch-detection",
+    "spritekit",
+    "swift",
+    "swiftui",
+    "acoustic-puzzle"
+   ]
+  },
+  {
+   "name": "agent-quota-monitor",
+   "url": "https://github.com/mathMing/agent-quota-monitor",
+   "text": "Local-first multi-agent & multi-account AI quota monitor desktop app (Codex, Gemini CLI, DeepSeek, DSH, Hermes, Claude Code, and 19+ providers)",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "ai-agents",
+    "claude-code",
+    "cli",
+    "codex",
+    "cross-platform",
+    "desktop-app",
+    "python",
+    "quota-monitor"
+   ]
+  },
+  {
+   "name": "k230d-part-inspector",
+   "url": "https://github.com/mathMing/k230d-part-inspector",
+   "text": "正点原子 K230D BOX 零件几何特征综合质检仪与本机可视化展示平台",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "canmv",
+    "edge-ai",
+    "embedded-vision",
+    "industrial-inspection",
+    "int8-quantization",
+    "k230",
+    "threejs",
+    "onnx-wasm"
+   ]
+  },
+  {
+   "name": "hello-agents",
+   "url": "https://github.com/mathMing/hello-agents",
+   "text": "📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "DPTPRO",
+   "url": "https://github.com/mathMing/DPTPRO",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "neuromore-Studio",
+   "url": "https://github.com/mathMing/neuromore-Studio",
+   "text": "neuromore Studio is your all-in-one biofeedback suite",
+   "fork": true,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "MissShift",
+   "url": "https://github.com/mathMing/MissShift",
+   "text": "训练时模态随机缺失，部署时缺失却与采集质量或场景内容相关——即使平均缺失率相同，留下来的样本也可能不同。本仓库研究这一\"缺失机制变化\"导致的失效，并回答一个方法问题：仅凭当前可用输入，能否预测补全是否会改善下游决策？  与\"重建误差越低越好\"不同，我们关注补全对任务的实际收益，并在未见缺失机制上检验收益判断是否仍然可靠。第一轮实验用图文分类做诊断（冻结骨干，分别检查预测头、补全器与选择策略），并与直接预测、总是补全、简单置信度门控等基线比较。",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": [
+    "distribution-shift",
+    "missing-modality",
+    "mnar",
+    "multimodal",
+    "trustworthy-ml"
+   ]
+  },
+  {
+   "name": "AI4C",
+   "url": "https://github.com/mathMing/AI4C",
+   "text": "基于视网膜基础模型(RETFound)的眼底—全身慢病早筛与城市健康管理平台",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "ai-for-healthcare",
+    "digital-twin",
+    "fastapi",
+    "medical-imaging",
+    "ophthalmology",
+    "pytorch",
+    "retfound",
+    "streamlit"
+   ]
+  },
+  {
+   "name": "GOSIM",
+   "url": "https://github.com/mathMing/GOSIM",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "HKS930",
+   "url": "https://github.com/mathMing/HKS930",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": [
+    "ai-agents",
+    "arc-bench",
+    "automation",
+    "hackathon",
+    "typescript"
+   ]
+  },
+  {
+   "name": "EDA-MUXI",
+   "url": "https://github.com/mathMing/EDA-MUXI",
+   "text": "EDA-MUXI",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "cpp",
+    "cuda",
+    "eda",
+    "gpu-computing",
+    "mxmaca",
+    "sparse-matrix",
+    "spice"
+   ]
+  },
+  {
+   "name": "mathMOdelHands",
+   "url": "https://github.com/mathMing/mathMOdelHands",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "26mathMOdel",
+   "url": "https://github.com/mathMing/26mathMOdel",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TeX",
+   "topics": []
+  },
+  {
+   "name": "MG-VP",
+   "url": "https://github.com/mathMing/MG-VP",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "MedFlow",
+   "url": "https://github.com/mathMing/MedFlow",
+   "text": "An AI-powered research pipeline platform for medical science. Build, automate, and scale end-to-end workflows—from data to AI analysis. Accelerates discovery, improves reproducibility, and enables collaboration across clinical, imaging, and multi-omics research.",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "3d-segmentation",
+    "feishu",
+    "medical-imaging",
+    "mlops",
+    "monai",
+    "pytorch",
+    "research-pipeline"
+   ]
+  },
+  {
+   "name": "GJA",
+   "url": "https://github.com/mathMing/GJA",
+   "text": "2026.9",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "end",
+   "url": "https://github.com/mathMing/end",
+   "text": "后端知识库",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Protenix-RNA",
+   "url": "https://github.com/mathMing/Protenix-RNA",
+   "text": "蛋白质与RNA结构预测",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": [
+    "ai-for-science",
+    "protein-structure",
+    "rna",
+    "structural-biology"
+   ]
+  },
+  {
+   "name": "Embodied-AI-Guide",
+   "url": "https://github.com/mathMing/Embodied-AI-Guide",
+   "text": "[Lumina Embodied AI] 具身智能技术指南 Embodied-AI-Guide",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "gpustack",
+   "url": "https://github.com/mathMing/gpustack",
+   "text": "Simple, scalable AI model deployment on GPU clusters",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "easy-dataset",
+   "url": "https://github.com/mathMing/easy-dataset",
+   "text": "A powerful tool for creating fine-tuning datasets for LLM",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "v2rayN",
+   "url": "https://github.com/mathMing/v2rayN",
+   "text": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others",
+   "fork": true,
+   "stars": 0,
+   "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "getMcp",
+   "url": "https://github.com/mathMing/getMcp",
+   "text": "getmcp",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "MCP",
+   "url": "https://github.com/mathMing/MCP",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "skills-github-pages",
+   "url": "https://github.com/mathMing/skills-github-pages",
+   "text": "My clone repository",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "open_clip",
+   "url": "https://github.com/mathMing/open_clip",
+   "text": "An open source implementation of CLIP.",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "EyeCLIP",
+   "url": "https://github.com/mathMing/EyeCLIP",
+   "text": "眼底疾病分类",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "OpenManus",
+   "url": "https://github.com/mathMing/OpenManus",
+   "text": "No fortress, purely open ground.  OpenManus is Coming.",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Fundus-Image-Classification",
+   "url": "https://github.com/mathMing/Fundus-Image-Classification",
+   "text": "Multi-Label Classification of Eye Diseases",
+   "fork": true,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "devFind",
+   "url": "https://github.com/mathMing/devFind",
+   "text": "devFind is an open source project that aims to create a platform for developers to showcase their skills and connect with potential collaborators, all in a user-friendly and searchable format.",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "React-Project",
+   "url": "https://github.com/mathMing/React-Project",
+   "text": "React-Project",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "react",
+   "url": "https://github.com/mathMing/react",
+   "text": "京东首页构建",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "ha_xiaomi_home",
+   "url": "https://github.com/mathMing/ha_xiaomi_home",
+   "text": "Xiaomi Home Integration for Home Assistant",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  }
+ ]
+}
