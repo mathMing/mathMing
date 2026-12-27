@@ -76,6 +76,21 @@
 > **[HKS930](https://github.com/mathMing/HKS930)** *（基于 Octos 的 ARC-Bench 智能体适配器）* ·
 > **[Protenix-RNA](https://github.com/mathMing/Protenix-RNA)** *（蛋白质与 RNA 结构预测）*
 
+### 最近活跃公开仓库
+
+<!-- AUTO:RECENT_REPOS:START -->
+| 仓库 | 语言 | Star / 版本 | 最近更新 | 简介 |
+| :--- | :--- | :---: | :---: | :--- |
+| **[net-pulse](https://github.com/mathMing/net-pulse)** · [在线](https://mathming.github.io/net-pulse/) | `JavaScript` | ★ 0 | `2026-12-17` | Pure static web diagnostics for IP purity, network stability, WebRTC & DNS le… |
+| **[raster-lab](https://github.com/mathMing/raster-lab)** · [在线](https://mathming.github.io/raster-lab/) | `Python` | ★ 0 | `2026-12-15` | 光栅实验室 · 通过图像对照实验、带出处的问答和分轮练习理解图像处理原理。OpenCV + BGE + Qwen. |
+| **[k230d-part-inspector](https://github.com/mathMing/k230d-part-inspector)** | `Python` | ★ 0 | `2026-12-10` | 正点原子 K230D BOX 零件几何特征综合质检仪与本机可视化展示平台 |
+| **[PitchCraft](https://github.com/mathMing/PitchCraft)** | `Swift` | ★ 0 | `2026-12-08` | Acoustic physics puzzle, real-time YIN pitch tracking, AI counterpoint, and E… |
+| **[colab-monitor](https://github.com/mathMing/colab-monitor)** | `Python` | ★ 1 · `v1.0.0` | `2026-12-08` | Cross-platform desktop & web monitor for Google Colab GPU/TPU availability (m… |
+| **[agent-quota-monitor](https://github.com/mathMing/agent-quota-monitor)** | `Python` | ★ 0 · `v1.0.0` | `2026-12-08` | Local-first multi-agent & multi-account AI quota monitor desktop app (Codex,… |
+
+<sub>自动同步于 `2026-12-27`（Asia/Shanghai）· 仅统计公开非 fork 原创仓库</sub>
+<!-- AUTO:RECENT_REPOS:END -->
+
 ---
 
 ## 技术栈与软硬件平台

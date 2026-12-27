@@ -6,7 +6,8 @@
 
 ## 1. 启用自托管统计图与 Snake 贡献蛇动画
 
-本仓库包含两个 GitHub Actions 工作流：
+本仓库包含三个自托管 GitHub Actions 工作流（均无需第三方统计服务，且已显式声明 `permissions: contents: write`）：
+- `.github/workflows/update-profile.yml`（每日 `04:17 UTC` 运行 `scripts/update_profile.py`，自动同步主图 `neural-pulse-lattice.svg` 中的 `public repos` / `contrib/yr` / 版本时间戳，并更新双语 README 中的「最近活跃公开仓库」表格）
 - `.github/workflows/profile-metrics.yml`（每周日 `02:00 UTC` 自动刷新 `assets/metrics-light.svg` 与 `assets/metrics-dark.svg`）
 - `.github/workflows/snake.yml`（每日 `06:23 UTC` 及推送 `main` 时通过 `Platane/snk/svg-only@v3` 生成深浅色贡献蛇 SVG 到独立的 `output` 分支）
 

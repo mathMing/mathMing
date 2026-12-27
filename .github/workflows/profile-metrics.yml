@@ -9,6 +9,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: profile-main-writer
+  cancel-in-progress: false
+
 jobs:
   update-metrics:
     runs-on: ubuntu-latest

@@ -163,7 +163,7 @@
       <text x="0" y="20" data-slot="stat_two_label" data-max="20">edges</text>     <text x="160" y="20" fill="#fef3c7" data-slot="stat_two_value" data-max="20">15</text>
       <text x="0" y="40" data-slot="stat_three_label" data-max="20">signals/sec</text><text x="160" y="40" fill="#fef3c7" data-slot="stat_three_value" data-max="20">9</text>
       <text x="0" y="60" data-slot="stat_four_label" data-max="20">public repos</text> <text x="160" y="60" fill="#fef3c7" data-slot="stat_four_value" data-max="20">25</text>
-      <text x="0" y="80" data-slot="stat_five_label" data-max="20">contrib/yr</text> <text x="160" y="80" fill="#fef3c7" data-slot="stat_five_value" data-max="20">59</text>
+      <text x="0" y="80" data-slot="stat_five_label" data-max="20">contrib/yr</text> <text x="160" y="80" fill="#fef3c7" data-slot="stat_five_value" data-max="20">1,145</text>
     </g>
 
     <line x1="840" y1="320" x2="1140" y2="320" stroke="#1a2a4a" stroke-width="0.6"/>
