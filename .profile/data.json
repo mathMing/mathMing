@@ -1,21 +1,21 @@
 {
- "key": "3d31e777",
+ "key": "9d77b1cc",
  "stars": 2,
- "contributions": 102,
- "repos": 41,
+ "contributions": 142,
+ "repos": 42,
  "followers": 8,
  "languages": [
   [
    "Python",
-   2567266
+   2613732
   ],
   [
    "TypeScript",
-   433226
+   726647
   ],
   [
    "JavaScript",
-   368865
+   405892
   ],
   [
    "Swift",
@@ -30,8 +30,8 @@
    211654
   ],
   [
-   "HTML",
-   166582
+   "CSS",
+   184928
   ]
  ],
  "days": [
@@ -121,12 +121,12 @@
     "today": false
    },
    {
-    "c": 14,
+    "c": 17,
     "day": 29,
     "today": false
    },
    {
-    "c": 0,
+    "c": 13,
     "day": 30,
     "today": false
    },
@@ -136,7 +136,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 24,
     "day": 1,
     "today": true
    },
@@ -144,8 +144,8 @@
   ]
  ],
  "streak": {
-  "current": 0,
-  "longest": 3
+  "current": 1,
+  "longest": 4
  },
  "pins": [
   {
@@ -278,6 +278,26 @@
    "stars": 1,
    "language": "PHP",
    "topics": []
+  },
+  {
+   "name": "RiboTrust",
+   "url": "https://github.com/mathMing/RiboTrust",
+   "text": "蛋白质–RNA 复合物三维结构探索与复核平台。联动序列、热图与三维视图，基于 286 个 AlphaFold 3 预测目标回测有限复核预算下的漏查风险。",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": [
+    "alphafold3",
+    "bioinformatics",
+    "molecular-visualization",
+    "nextjs",
+    "protein-rna-interactions",
+    "sqlite",
+    "structural-biology",
+    "threejs",
+    "typescript",
+    "webgl"
+   ]
   },
   {
    "name": "privacy-hybrid-gui-agent",
